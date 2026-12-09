@@ -56,9 +56,7 @@ if (heroCard) {
 
   // курсор → --hx / --hy: координаты мыши внутри карточки.
   // Пятно плавно догоняет мышь: за кадр проходит 15% оставшегося пути.
-  const noMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  if (!noMotion) {
+  {
     let targetX = 0, targetY = 0, spotX = 0, spotY = 0, frame = null;
 
     function moveSpot() {

@@ -1908,14 +1908,3 @@ a.partner--invite:hover .partner__more svg {
     padding-top: 48px;
   }
 }
-
-/* если в системе отключены анимации */
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation: none !important;
-    transition: none !important;
-  }
-  .reveal      { opacity: 1; transform: none; }
-}

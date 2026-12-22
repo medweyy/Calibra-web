@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Тарифы — Calibra Deboost</title>
+  <meta name="description" content="Тарифы Calibra Deboost: пробный период, день, неделя и месяц.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
   <!-- Шрифты с Google Fonts: Manrope для текста, Geist Mono для цифр -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -88,7 +90,7 @@
             <span class="login__text">Войти</span>
           </a>
 
-          <button class="burger" id="burger" type="button" aria-label="Меню">
+          <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav">
             <span></span><span></span><span></span>
           </button>
         </div>
@@ -130,8 +132,7 @@
           <p class="plan__days">7 дней</p>
           <p class="plan__price"><span class="mono">0</span> ₽</p>
           <p class="plan__per-day">Без оплаты</p>
-          <!-- data-free: бесплатный тариф, script.js покажет другое сообщение -->
-          <button class="btn btn--ghost btn--full" type="button" data-plan="Пробный" data-free>Попробовать</button>
+          <button class="btn btn--soon btn--full" type="button" disabled>Скоро</button>
         </article>
         <article class="card plan">
           <div class="plan__top">
@@ -140,8 +141,7 @@
           <p class="plan__days">1 день</p>
           <p class="plan__price"><span class="mono">249</span> ₽</p>
           <p class="plan__per-day">249 ₽ в день</p>
-          <!-- data-plan: какой тариф покупают (читает script.js) -->
-          <button class="btn btn--ghost btn--full" type="button" data-plan="День">Купить</button>
+          <button class="btn btn--soon btn--full" type="button" disabled>Скоро</button>
         </article>
         <article class="card plan">
           <div class="plan__top">
@@ -150,8 +150,7 @@
           <p class="plan__days">7 дней</p>
           <p class="plan__price"><span class="mono">999</span> ₽</p>
           <p class="plan__per-day">≈ 143 ₽ в день</p>
-          <!-- data-plan: какой тариф покупают (читает script.js) -->
-          <button class="btn btn--ghost btn--full" type="button" data-plan="Неделя">Купить</button>
+          <button class="btn btn--soon btn--full" type="button" disabled>Скоро</button>
         </article>
         <article class="card plan plan--main">
           <div class="plan__top">
@@ -161,13 +160,11 @@
           <p class="plan__days">30 дней</p>
           <p class="plan__price"><span class="mono">1&nbsp;999</span> ₽</p>
           <p class="plan__per-day">≈ 67 ₽ в день</p>
-          <!-- data-plan: какой тариф покупают (читает script.js) -->
-          <button class="btn btn--dark btn--full" type="button" data-plan="Месяц">Купить</button>
+          <button class="btn btn--soon btn--full" type="button" disabled>Скоро</button>
         </article>
       </div>
 
-      <!-- сообщение после нажатия «Купить» (пока оплата не подключена) -->
-      <p class="plans__note" id="buyNote" role="status"></p>
+      <p class="plans__note">Продажи ещё не открыты. Дату старта объявим в <a href="https://t.me/CalibraDeboost" target="_blank" rel="noopener noreferrer">Telegram-канале</a>.</p>
     </section>
 
     <!-- ===== ЧТО ВХОДИТ ===== -->
@@ -190,6 +187,10 @@
       </div>
       <!-- <details> раскрывается сам, без JavaScript -->
       <div class="faq">
+        <details class="faq__item">
+          <summary>Когда можно будет купить?</summary>
+          <div class="faq__body"><p>Скоро. Дату старта объявим в новостном канале в Telegram.</p></div>
+        </details>
         <details class="faq__item">
           <summary>Что будет, если купить тариф, пока действует старый?</summary>
           <div class="faq__body"><p>Новый срок добавится к оставшемуся — ничего не сгорит.</p></div>

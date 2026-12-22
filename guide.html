@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Инструкция и установка — Calibra Deboost</title>
+  <meta name="description" content="Как установить Calibra Deboost: аккаунт, тариф, установка и запуск.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
   <!-- Шрифты с Google Fonts: Manrope для текста, Geist Mono для цифр -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -88,7 +90,7 @@
             <span class="login__text">Войти</span>
           </a>
 
-          <button class="burger" id="burger" type="button" aria-label="Меню">
+          <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav">
             <span></span><span></span><span></span>
           </button>
         </div>
@@ -115,49 +117,81 @@
 
     <!-- ===== ЗАГОЛОВОК СТРАНИЦЫ ===== -->
     <section class="page-head">
-      <div class="eyebrow"><span class="dot"></span><span class="sk sk--eyebrow"></span></div>
-      <span class="sk sk--h1 sk--w60"></span>
-      <span class="sk sk--line sk--w40"></span>
+      <h1 class="page-title">Инструкция и установка</h1>
+      <p class="page-desc">Четыре шага от регистрации до первого запуска.</p>
     </section>
 
-    <!-- ===== ШАГИ УСТАНОВКИ ===== -->
+    <!-- ===== ШАГИ УСТАНОВКИ =====
+         Картинки справа — схемы, а не скриншоты программы -->
     <section class="section reveal">
       <ol class="guide">
         <li class="guide__step card">
           <span class="guide__num mono">1</span>
           <div class="guide__text">
-            <span class="sk sk--h3"></span>
-            <span class="sk sk--line"></span>
-            <span class="sk sk--line sk--w70"></span>
+            <h2 class="step__title">Создайте аккаунт</h2>
+            <p class="step__text">Нужны логин, email и пароль. Если вас пригласил друг, впишите его реферальный код.</p>
+            <a class="btn btn--ghost guide__btn" href="register.html">Регистрация</a>
           </div>
-          <div class="ph"></div>
+          <div class="shot" aria-hidden="true">
+            <svg viewBox="0 0 320 160">
+              <rect class="shot__win" x="90" y="12" width="140" height="136" rx="12"/>
+              <g class="shot__field"><rect x="106" y="28" width="108" height="22" rx="7"/><rect x="106" y="58" width="108" height="22" rx="7"/><rect x="106" y="88" width="108" height="22" rx="7"/></g>
+              <g class="shot__type"><rect x="114" y="37" width="52" height="4" rx="2"/><rect x="114" y="67" width="72" height="4" rx="2"/><rect x="114" y="97" width="40" height="4" rx="2"/></g>
+              <rect class="shot__fill" x="106" y="118" width="108" height="20" rx="10"/>
+            </svg>
+          </div>
         </li>
         <li class="guide__step card">
           <span class="guide__num mono">2</span>
           <div class="guide__text">
-            <span class="sk sk--h3"></span>
-            <span class="sk sk--line"></span>
-            <span class="sk sk--line sk--w70"></span>
+            <h2 class="step__title">Выберите тариф</h2>
+            <p class="step__text">Возможности везде одинаковые, отличается только срок. Начать можно с пробных 7 дней.</p>
+            <a class="btn btn--ghost guide__btn" href="prices.html">Тарифы</a>
           </div>
-          <div class="ph"></div>
+          <div class="shot" aria-hidden="true">
+            <svg viewBox="0 0 320 160">
+              <rect class="shot__win" x="24" y="36" width="60" height="92" rx="10"/>
+              <rect class="shot__win" x="94" y="36" width="60" height="92" rx="10"/>
+              <rect class="shot__win" x="164" y="36" width="60" height="92" rx="10"/>
+              <g class="shot__lift"><rect class="shot__fill" x="234" y="36" width="60" height="92" rx="10"/><g class="shot__inv"><rect x="244" y="50" width="26" height="4" rx="2"/><rect x="244" y="70" width="38" height="14" rx="4"/><rect x="244" y="106" width="40" height="12" rx="6"/></g></g>
+              <g class="shot__dim"><rect x="34" y="50" width="26" height="4" rx="2"/><rect x="34" y="70" width="20" height="14" rx="4"/><rect x="104" y="50" width="26" height="4" rx="2"/><rect x="104" y="70" width="28" height="14" rx="4"/><rect x="174" y="50" width="26" height="4" rx="2"/><rect x="174" y="70" width="34" height="14" rx="4"/></g>
+            </svg>
+          </div>
         </li>
         <li class="guide__step card">
           <span class="guide__num mono">3</span>
           <div class="guide__text">
-            <span class="sk sk--h3"></span>
-            <span class="sk sk--line"></span>
-            <span class="sk sk--line sk--w70"></span>
+            <h2 class="step__title">Скачайте и установите</h2>
+            <p class="step__text">Программа работает на Windows&nbsp;10 и Windows&nbsp;11. Ссылка на установщик появится здесь в день запуска.</p>
+            <button class="btn btn--soon guide__btn" type="button" disabled>Скоро</button>
           </div>
-          <div class="ph"></div>
+          <div class="shot" aria-hidden="true">
+            <svg viewBox="0 0 320 160">
+              <rect class="shot__win" x="40" y="18" width="240" height="124" rx="12"/>
+              <path class="shot__rule" d="M40 42H280"/>
+              <g class="shot__dim"><circle cx="54" cy="30" r="3"/><circle cx="65" cy="30" r="3"/><circle cx="76" cy="30" r="3"/></g>
+              <path class="shot__arrow" d="M160 56V84M148 74L160 86L172 74"/>
+              <rect class="shot__track" x="70" y="108" width="180" height="8" rx="4"/>
+              <rect class="shot__fill shot__progress" x="70" y="108" width="180" height="8" rx="4"/>
+            </svg>
+          </div>
         </li>
         <li class="guide__step card">
           <span class="guide__num mono">4</span>
           <div class="guide__text">
-            <span class="sk sk--h3"></span>
-            <span class="sk sk--line"></span>
-            <span class="sk sk--line sk--w70"></span>
+            <h2 class="step__title">Запустите бота</h2>
+            <p class="step__text">Откройте Dota&nbsp;2, затем Calibra. Подробности первого запуска добавим вместе с релизом, а если что-то не выходит, пишите в поддержку.</p>
+            <a class="btn btn--ghost guide__btn" href="https://t.me/Calibrasupport_bot" data-support target="_blank" rel="noopener noreferrer">Поддержка</a>
           </div>
-          <div class="ph"></div>
+          <div class="shot" aria-hidden="true">
+            <svg viewBox="0 0 320 160">
+              <rect class="shot__win" x="40" y="18" width="240" height="124" rx="12"/>
+              <path class="shot__rule" d="M40 42H280"/>
+              <g class="shot__dim"><circle cx="54" cy="30" r="3"/><circle cx="65" cy="30" r="3"/><circle cx="76" cy="30" r="3"/></g>
+              <svg class="shot__logo" x="52" y="60" width="60" height="60" viewBox="0 0 64 64"><use href="#calibra-logo"/></svg>
+              <path class="art__line art__draw" pathLength="100" d="M128 62L152 72L170 66L196 92L214 86L262 122"/>
+            </svg>
+          </div>
         </li>
       </ol>
     </section>
@@ -165,15 +199,15 @@
     <!-- ===== СИСТЕМНЫЕ ТРЕБОВАНИЯ ===== -->
     <section class="section reveal">
       <div class="section__head">
-        <div class="eyebrow"><span class="dot"></span><span class="sk sk--eyebrow"></span></div>
-        <span class="sk sk--h2"></span>
+        <h2 class="section__title">Что понадобится</h2>
       </div>
-      <div class="specs card">
-        <div class="specs__row"><span class="sk sk--label"></span><span class="sk sk--line sk--w40"></span></div>
-        <div class="specs__row"><span class="sk sk--label"></span><span class="sk sk--line sk--w40"></span></div>
-        <div class="specs__row"><span class="sk sk--label"></span><span class="sk sk--line sk--w40"></span></div>
-        <div class="specs__row"><span class="sk sk--label"></span><span class="sk sk--line sk--w40"></span></div>
-      </div>
+      <dl class="specs card">
+        <div class="specs__row"><dt>Система</dt><dd>Windows 10 или Windows 11</dd></div>
+        <div class="specs__row"><dt>Игра</dt><dd>Установленная Dota 2</dd></div>
+        <div class="specs__row"><dt>Интернет</dt><dd>Постоянное подключение</dd></div>
+        <div class="specs__row"><dt>Аккаунт</dt><dd>Аккаунт Calibra с пробным или платным тарифом</dd></div>
+      </dl>
+      <p class="notice">Правила Valve запрещают ботов и намеренные поражения, за это аккаунт могут заблокировать. Не запускайте бота там, где боитесь потерять инвентарь.</p>
     </section>
 
   </main>

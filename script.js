@@ -94,7 +94,21 @@ const burger = document.getElementById("burger");
 const nav = document.getElementById("nav");
 
 burger.addEventListener("click", function () {
-  nav.classList.toggle("is-open");
+  const isOpen = nav.classList.toggle("is-open");
+  burger.setAttribute("aria-expanded", isOpen);
+});
+
+function closeMenu() {
+  nav.classList.remove("is-open");
+  burger.setAttribute("aria-expanded", "false");
+}
+
+// меню закрывается кликом мимо него и клавишей Esc
+document.addEventListener("click", function (event) {
+  if (!event.target.closest("#nav, #burger")) closeMenu();
+});
+document.addEventListener("keydown", function (event) {
+  if (event.key === "Escape") closeMenu();
 });
 
 // ---------- 2. Переключатель темы ----------
@@ -132,25 +146,7 @@ systemTheme.addEventListener("change", function (e) {
   }
 });
 
-// ---------- 3. Кнопки «Купить» на странице тарифов ----------
-// Оплата пока не подключена. Не вошёл — отправляем на вход,
-// вошёл — показываем сообщение под тарифами.
-document.querySelectorAll("[data-plan]").forEach(function (button) {
-  button.addEventListener("click", function () {
-    if (!getSessionLogin()) {
-      location.href = "login.html";
-      return;
-    }
-    const note = document.getElementById("buyNote");
-    if ("free" in button.dataset) {
-      note.textContent = "Пробный период можно будет активировать в ближайшее время.";
-    } else {
-      note.textContent = "Тариф «" + button.dataset.plan + "»: оплата появится в ближайшее время.";
-    }
-  });
-});
-
-// ---------- 4. Появление блоков при прокрутке ----------
+// ---------- 3. Появление блоков при прокрутке ----------
 // IntersectionObserver следит, когда элемент попадает в экран
 const revealObserver = new IntersectionObserver(function (entries) {
   entries.forEach(function (entry) {
